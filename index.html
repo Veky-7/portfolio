@@ -68,8 +68,8 @@ a{color:inherit}
 .m2 .k{font-size:13px;font-weight:800;color:var(--red);letter-spacing:.04em}
 .m2 .row h2{margin-top:10px;font-size:50px;line-height:1.22;font-weight:800;letter-spacing:-.05em}
 .m2 .row p{font-size:18px;line-height:1.85;color:#3A3936}
-.core{display:grid;grid-template-columns:repeat(5,1fr);border-top:1.5px solid #111110}
-.core div{padding:24px 22px 34px;border-right:1.5px solid #111110}.core div:last-child{border-right:0}
+.core{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid #111110}
+.core div{padding:24px 26px 34px;border-right:1.5px solid #111110;border-bottom:1.5px solid #111110}.core div:nth-child(3n){border-right:0}.core div:nth-child(n+4){border-bottom:0}
 .core i{font-family:Archivo,sans-serif;font-stretch:62%;font-weight:900;font-style:normal;font-size:44px;line-height:1;display:block}
 .core b{display:block;margin-top:14px;font-size:21px;font-weight:800;letter-spacing:-.04em}
 .core span{display:block;margin-top:8px;font-size:15px;line-height:1.65;color:#3A3936}
@@ -150,6 +150,22 @@ a{color:inherit}
 .m2 .big{text-shadow:0 1px 0 #D6D2CA,0 2px 0 #CFCAC1,0 3px 0 #C8C3B9,0 4px 0 #C1BBB0,0 5px 0 #BAB4A8,0 6px 0 #B3AC9F,0 8px 14px rgba(17,17,16,.18),0 18px 30px rgba(17,17,16,.12)}
 .cr h2{text-shadow:0 1px 0 #D6D2CA,0 2px 0 #CCC7BE,0 3px 0 #C2BCB1,0 4px 0 #B8B1A5,0 10px 18px rgba(17,17,16,.16)}
 .st b{text-shadow:0 1px 0 #B98C45,0 2px 0 #A87C38,0 3px 0 #976D2D,0 4px 0 #855F23,0 10px 22px rgba(0,0,0,.45)}
+
+.ip{margin-top:18px;font-size:13px;font-weight:600;color:#6A5F52;letter-spacing:-.01em}
+.stores{display:flex;gap:10px;margin-top:22px}
+.stores a{display:flex;flex-direction:column;justify-content:center;min-width:150px;padding:9px 18px;border-radius:12px;background:linear-gradient(180deg,#22202A,#0E0D12);color:#fff;text-decoration:none;font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.1;box-shadow:0 5px 0 #000,0 12px 20px -6px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.15);transition:transform .15s}
+.stores a small{font-size:10px;font-weight:600;letter-spacing:.02em;opacity:.8}.stores a:active{transform:translateY(4px)}
+.chn{background:var(--paper);color:#111110;padding:100px 56px}
+.chn .h{border-bottom:1.5px solid #111110;padding-bottom:26px}.chn .eyebrow{color:var(--red)}
+.chn h2{font-size:52px;font-weight:800;letter-spacing:-.055em;line-height:1.2;margin-top:12px}
+.chn .g{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:36px;perspective:1000px}
+.chn article{background:#fff;border-radius:16px;padding:24px 22px 28px;box-shadow:0 2px 0 #E0DCD4,0 18px 30px -18px rgba(17,17,16,.35);transition:transform .4s}
+.chn article:hover{transform:translateY(-8px) rotateX(6deg)}
+.chn i{font-family:"Bodoni Moda",serif;font-size:14px;color:var(--red)}.chn h3{font-size:24px;font-weight:800;letter-spacing:-.04em;margin-top:10px}
+.chn p{font-size:14.5px;line-height:1.65;color:#3A3936;margin-top:8px}
+.con .cl{margin-top:26px;border-top:1px solid rgba(241,238,230,.3)}
+.con .cl div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid rgba(241,238,230,.2);font-size:17px}
+.con .cl b{color:var(--gold);font-weight:800}.con .cl span{color:#E6E0D6}.con .cl+p{font-size:14px!important;color:#A9A296!important;margin-top:14px!important}
 /* stats */
 .st{background:var(--ink);color:var(--bone);display:grid;grid-template-columns:repeat(4,1fr)}
 .st div{padding:56px 40px 50px;border-right:1px solid rgba(241,238,230,.16)}.st div:last-child{border-right:0}
@@ -208,6 +224,7 @@ a{color:inherit}
  .idx{left:0;right:0;width:auto;bottom:84px;perspective:800px}.deck{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 20px 26px;gap:12px;scrollbar-width:none}.deck::-webkit-scrollbar{display:none}.card{flex:0 0 128px;height:176px;margin-left:0;scroll-snap-align:start;transform:none}.idx span{font-size:15px}.idx em{font-size:10.5px}
  .tape{height:110px}.tape .tick{font-size:13px;padding:11px 0}
  .foot{left:20px;bottom:24px}.btn{padding:12px 20px;font-size:14px}
+ .core div:nth-child(n){border-right:0;border-bottom:1px solid rgba(17,17,16,.25)}
  .m2 .bar{padding:14px 20px;font-size:10px}.m2 .stagebox{height:auto;padding-bottom:26px}.m2 .big{font-size:21vw;margin-top:22px}.m2 .ph{position:relative;left:0;top:0;transform:none;width:calc(100% - 40px);margin:-8px 20px 0}.m2 .row{grid-template-columns:1fr;gap:14px;padding:0 20px 44px}.m2 .row h2{font-size:30px}.m2 .row p{font-size:15px}.core{grid-template-columns:1fr}.core div{border-right:0;border-bottom:1px solid rgba(17,17,16,.25);padding:18px 20px}.core i{font-size:30px}.rs figure{margin:30px 20px 0}
  .rs{padding:60px 0 64px}.rs .in{grid-template-columns:1fr;gap:16px;padding:0 20px}.rs h2{font-size:30px}.rs p{font-size:15px}.city{font-size:64px;margin-top:34px}
  .wk{padding:60px 20px 20px}.wk .h{display:block}.wk h2{font-size:32px}.wk .h p{margin-top:12px}.wk article,.wk article:nth-of-type(2){grid-template-columns:1fr;gap:18px;padding:40px 0}.wk article:nth-of-type(2) .n,.wk article:nth-of-type(2) figure,.wk article:nth-of-type(2) .tx{grid-column:auto;grid-row:auto}.wk article:nth-of-type(2) figure{order:0}.wk .n{font-size:64px}.wk h3{font-size:26px}.wk article p{font-size:15px}.wk figure{order:-1}
@@ -217,6 +234,7 @@ a{color:inherit}
  .aw{padding:64px 20px 70px}.aw .h{display:block}.aw h2{font-size:66px}.aw .h p{margin-top:16px}
  .arow{grid-template-columns:1fr;gap:12px;padding:22px 0}.arow .rk{font-size:30px}.arow h3{font-size:20px}.arow figure{height:180px}.arow figure.t{display:none}.arow .yr{text-align:left}
  .aw .h{margin:-64px -20px 30px;padding:64px 20px 30px;min-height:0;display:block}.aw .hero{position:relative;inset:auto;height:56vw;margin:-64px -20px 20px}.aw .hero img{width:100%;-webkit-mask-image:none;mask-image:none}.aw .h>p{background:none;padding:0}.back{min-height:92vh}.back{padding-bottom:58vw!important}.back .bg{height:62vw;background-size:200% auto;background-position:50% 80%}
+ .chn{padding:60px 20px}.chn h2{font-size:30px}.chn .g{grid-template-columns:1fr 1fr;gap:10px}.chn article{padding:18px 16px}.chn article:last-child{grid-column:span 2}.chn h3{font-size:19px}.chn p{font-size:13px}.stores a{min-width:0;flex:1;font-size:15px}.con .cl div{grid-template-columns:90px 1fr;font-size:15px}
  .con{grid-template-columns:1fr;padding:60px 20px;gap:20px}.con h2{font-size:31px}.con p{font-size:16px}
  .st{grid-template-columns:1fr 1fr}.st div{padding:34px 20px;border-bottom:1px solid rgba(241,238,230,.16)}.st b{font-size:70px}.st small{font-size:14px}.st span{font-size:13px}.track{height:30px}.track em{display:none}.yrs span{font-size:13px}.yrs span:nth-child(3),.yrs span:nth-child(5){display:none}.lg{gap:12px;font-size:12px}
  .cr{padding:64px 20px}.cr .h{grid-template-columns:1fr;gap:16px}.cr h2{font-size:84px}.cr .h p{font-size:16px}
@@ -258,12 +276,13 @@ a{color:inherit}
   <div class="rv"><i>03</i><b>신사업 기획</b><span>시장조사부터 사업계획서까지 단독 기획</span></div>
   <div class="rv"><i>04</i><b>콘텐츠</b><span>브랜드 SNS 직접 운영. 유튜브·인스타·스레드 촬영·편집</span></div>
   <div class="rv"><i>05</i><b>디지털 · AI</b><span>AI 에이전트로 업무 도구를 만들어 쓰고 보고서·분석에 활용</span></div>
+  <div class="rv"><i>06</i><b>트렌드 리서치</b><span>해외 카페 현장 조사 · 싱가포르 · 런던 · 샌프란시스코 · 도쿄 · 시드니 · 파리 · 스위스 · 치앙마이</span></div>
  </div>
 </section>
 <section class="st">
  <div><b class="ct" data-to="19">19<small>년</small></b><span>외식·프랜차이즈 경력</span></div>
  <div><b class="ct" data-to="11">11<small>곳</small></b><span>거쳐 온 회사와 매장</span></div>
- <div><b class="ct" data-to="5">5<small>개 도시</small></b><span>해외 F&amp;B 직접 리서치</span></div>
+  <div><b class="ct" data-to="39">39<small>편</small></b><span>2026 공모전 출품</span></div>
  <div><b class="ct" data-to="5">5<small>건</small></b><span>2026 공모전 수상·본선</span></div>
 </section>
 <section class="cr" id="career">
@@ -276,17 +295,11 @@ a{color:inherit}
  <div class="job rv"><div class="d">2021.04 – 2021.07</div><h3>(주)명륜당<em>신규사업부 브랜드기획팀 과장</em></h3><ul><li>신규 브랜드 기획·R&amp;D·런칭 SV, 거래처 선정과 원가테이블 작성</li></ul></div>
  <div class="job rv"><div class="d">2020.12 – 2021.04</div><h3>마롱컴퍼니<em>아트스페이스 공간 카페 운영 총괄 팀장</em></h3><ul><li>시그니처 메뉴 개발, SPC·배스킨 등 거래처 협업</li></ul></div>
  <div class="job rv"><div class="d">2020.02 – 2020.12</div><h3>글래드유케임<em>개인 카페 창업 · 운영</em></h3><ul><li>직접 창업하고 운영한 개인 카페</li></ul></div>
- <div class="job rv"><div class="d">2016.07 – 2020.02<br>3년 8개월</div><h3>대림문화재단<em>운영팀 팀장 · 디뮤지엄 운영 총괄 SV</em></h3><ul><li>대림미술관 「미술관옆집카페」 오픈</li><li>디뮤지엄 「디카페」 전체 운영 (메뉴개발·영업·손익·재고관리)</li><li>전시장 대관 진행: 구글 유튜브 광고주 어워즈, 제네시스 GV80 출시 행사 등</li><li>SPC 원두 협업, 해외 F&amp;B 트렌드 리서치</li></ul></div>
+ <div class="job rv"><div class="d">2016.07 – 2020.02<br>3년 8개월</div><h3>대림문화재단<em>운영팀 팀장 · 디뮤지엄 운영 총괄 SV</em></h3><ul><li>대림미술관 「미술관옆집카페」 오픈</li><li>디뮤지엄 「디카페」 전체 운영 (메뉴개발·영업·손익·재고관리)</li><li>전시장 대관 진행: 구글 유튜브 광고주 어워즈, 제네시스 GV80 출시 행사 등</li><li>SPC 원두 협업</li><li>시즌 전시가 끝날 때마다 해외 카페 시장조사 · 메뉴 개발에 반영</li></ul></div>
  <div class="job rv"><div class="d">2012.08 – 2016.07<br>4년</div><h3>CJ제일제당(주) → CJ푸드빌(주)<em>비비고 신규사업부 대리</em></h3><ul><li>여의도 IFC CJ올리브마켓 오픈 멤버로 입사</li><li>메뉴개발·제조 오퍼레이션, 대형 푸드코트 손익관리</li><li>비비고 직영점장</li></ul></div>
  <div class="job rv"><div class="d">2011.10 – 2012.07</div><h3>JFnB · 쥬빌리쇼콜라띠에<em>종각점 대리</em></h3><ul><li>초콜릿 디저트·카페 매장 총괄 운영, 시즌별 R&amp;D</li></ul></div>
  <div class="job rv"><div class="d">2007.09 – 2011.08<br>4년</div><h3>롯데지알에스(주)<em>커피사업부 · 엔제리너스 직영점 매니저</em></h3><ul><li>직영점 운영, ISO 9001·14001·HACCP 인증 진행</li></ul></div>
  <div class="job rv"><div class="d">2007.01 – 2007.06</div><h3>(주)제너시스비비큐<em>BBQ 국내사업부문 전략기획팀</em></h3><ul><li>가맹점 VOC 관리, SV 지원, CO마케팅</li></ul></div>
-</section>
-<section class="rs">
- <div class="in"><h2 class="rv">새로운 트렌드는<br>직접 경험해야<br>내 것이 됩니다.</h2>
- <p class="rv">대림문화재단 시절, 시즌 전시가 끝날 때마다 해외 카페 시장조사를 다녔습니다. 싱가포르의 카야토스트 줄, 런던의 몬머스 커피, 샌프란시스코 블루보틀 1호점, 도쿄 시부야의 스트리머 커피, 시드니의 더 그라운드까지 직접 가서 보고 왔습니다.</p></div>
- <figure class="mk"><img src="img/pf_research.jpg" alt="싱가포르·런던·샌프란시스코·도쿄·시드니 카페 시장조사"></figure>
- <div class="city bd" id="city">Singapore<i>✦</i>London<i>✦</i>San Francisco<i>✦</i>Tokyo<i>✦</i>Sydney</div>
 </section>
 <section class="wk" id="work">
  <div class="h"><h2 class="rv">재직 중 직접 만든<br>실무 자료</h2><p class="rv">회사에서 실제로 쓰려고 기획하고 만든 것들입니다.</p></div>
@@ -303,7 +316,8 @@ a{color:inherit}
 <section class="f f1" id="f1">
  <div class="tx rv"><div class="no bd">Feature 01</div><h2>챙겨드림</h2>
   <p class="lead">어르신이 말 한마디 하면 공공 체육·문화 강좌를 찾아 신청 직전까지 함께 가는 서비스입니다. 기획·제작·운영을 AI 팀과 했고, 매일 새벽 강좌를 전부 눌러 보는 자동 검사로 지킵니다.</p>
-  <div class="stat"><div><b class="ct" data-to="12">12<small>/ 390팀</small></b><span>과기정통부 · NIA<br>AI 서비스 경진대회 본선</span></div><div><b class="ct" data-to="2">2<small>건</small></b><span>특허 출원<br>상표 출원 포함</span></div><div><b class="ct" data-to="18">18<small>곳</small></b><span>수도권 공단<br>강좌를 한곳에</span></div></div>
+  <div class="stat"><div><b class="ct" data-to="12">12<small>/ 390팀</small></b><span>과기정통부 · NIA<br>AI 서비스 경진대회 본선</span></div><div><b class="ct" data-to="3">3<small>건</small></b><span>특허 2 · 상표 1<br>출원</span></div><div><b class="ct" data-to="18">18<small>곳</small></b><span>수도권 공단<br>강좌를 한곳에</span></div></div>
+  <div class="ip">특허 출원 10-2026-0227949 · 10-2026-0260889 &nbsp;|&nbsp; 상표 출원 40-2026-0245471 「챙겨드림」</div>
   <a class="golink" href="https://veky-7.github.io/chaengyeo/intro/" target="_blank" rel="noopener">서비스 보러 가기 →</a></div>
  <div class="vis"><img class="stage" src="img/cg_stage.webp" alt="" data-par="0.06"><img class="gm" src="img/cg_gm_phone.webp" alt="챙겨드림 캐릭터"></div>
 </section>
@@ -312,9 +326,21 @@ a{color:inherit}
  <div class="vis"><img src="img/cp_m.png" alt="컬처픽 화면" data-par="0.10"><img src="img/cp_phone.png" alt="컬처픽 지도 화면" data-par="-0.08"></div>
  <div class="tx rv"><div class="no bd">Feature 02</div><h2>컬처픽</h2>
   <p class="lead">문화센터·도서관·주민센터에 흩어진 강좌와 전국 축제를 지도 한 장에 모은 앱입니다. 자료 수집부터 앱 출시, 사이트 운영, SNS까지 AI 팀과 직접 합니다.</p>
-  <div class="stat"><div><b class="ct" data-to="80401">80,401<small>개</small></b><span>앱에 실린 전국 강좌</span></div></div>
+  <div class="stat"><div><b class="ct" data-to="80401">80,401<small>개</small></b><span>앱에 실린 전국 강좌</span></div><div><b class="ct" data-to="2">2<small>곳</small></b><span>스토어 정식 출시<br>2026.11</span></div></div>
+  <div class="stores"><a href="https://apps.apple.com/kr/app/id6827465089" target="_blank" rel="noopener"><small>Download on the</small>App Store</a><a href="https://play.google.com/store/apps/details?id=kr.culturepick.app" target="_blank" rel="noopener"><small>GET IT ON</small>Google Play</a></div>
   <a class="golink" href="https://culturepick.co.kr/" target="_blank" rel="noopener">culturepick.co.kr →</a></div>
 </section>
+<section class="chn">
+ <div class="h rv"><div class="eyebrow">CONTENT · AI 팀이 운영하는 채널</div><h2>기획은 직접,<br>제작·운영은 AI 팀과.</h2></div>
+ <div class="g">
+  <article><i>YouTube · Instagram</i><h3>정지유</h3><p>AI 한복 도슨트가 한국의 역사와 여행지를 소개하는 채널</p></article>
+  <article><i>YouTube</i><h3>국민지갑</h3><p>생활 속 돈 정보를 쉬운 그림 설명으로 전하는 채널</p></article>
+  <article><i>YouTube</i><h3>코리아 첫걸음</h3><p>한국을 처음 찾은 외국인의 놀라움과 반응을 담는 채널</p></article>
+  <article><i>Instagram</i><h3>판결툰</h3><p>실제 판결을 웹툰으로 풀어 보는 인스타툰</p></article>
+  <article><i>Instagram · Threads · X</i><h3>컬처픽</h3><p>앱 홍보와 동네 행사 소식을 매일 올리는 SNS 운영</p></article>
+ </div>
+</section>
+
 
 <section class="aw" id="awards">
  <div class="h"><div class="hero" aria-hidden="true"><img src="img/pf_awards.jpg" alt=""></div><h2 class="bd">Awards<br><i>2026</i></h2><p>퇴사 뒤 다섯 달 동안 AI 영상과 서비스로 정부·공공 공모전에 나가 받은 결과입니다. 기획과 아이디어는 직접, 제작은 AI 팀과 했습니다.</p></div>
@@ -326,7 +352,7 @@ a{color:inherit}
 </section>
 
 <section class="con">
- <div class="rv"><div class="eyebrow">CONSULTING · 자문과 교육</div><h2>국내 신문사<br>AI 에이전트 세팅<br>자문 · 교육</h2><p>국내 신문사 한 곳(사명 비공개)의 AI 에이전트 업무 환경 세팅을 자문하고, 실무자가 직접 쓸 수 있도록 교육했습니다.</p></div>
+ <div class="rv"><div class="eyebrow">CONSULTING · 자문과 교육</div><h2>자문 · 교육</h2><div class="cl"><div><b>국내 신문사</b><span>AI 에이전트 업무 환경 세팅 자문 · 실무자 교육</span></div><div><b>공기업</b><span>교육자료 기획 · 제작</span></div></div><p>두 곳 모두 기관명은 밝히지 않습니다.</p></div>
  <figure class="mk tilt"><img src="img/pf_consult.jpg" alt="회의실에서 AI 에이전트 사용법을 교육하는 미니어처"></figure>
 </section>
 <section class="how">
@@ -369,7 +395,7 @@ a{color:inherit}
  // 스크롤에 따라 사진이 다른 속도로
  gsap.utils.toArray('[data-par]').forEach(function(el){var p=parseFloat(el.dataset.par);gsap.fromTo(el,{yPercent:-p*50},{yPercent:p*50,ease:'none',scrollTrigger:{trigger:el.closest('section'),start:'top bottom',end:'bottom top',scrub:true}})});
  // 큰 글자: 옆에서 밀려 들어옴
- gsap.fromTo('#city',{x:'8vw'},{x:function(){return -(document.getElementById('city').scrollWidth-innerWidth*0.9)},ease:'none',scrollTrigger:{trigger:'.rs',start:'top bottom',end:'bottom top',scrub:true}});
+ if(document.getElementById('city'))gsap.fromTo('#city',{x:'8vw'},{x:function(){return -(document.getElementById('city').scrollWidth-innerWidth*0.9)},ease:'none',scrollTrigger:{trigger:'.rs',start:'top bottom',end:'bottom top',scrub:true}});
  gsap.from('.cr h2',{xPercent:-20,opacity:0,duration:1.1,ease:E,scrollTrigger:{trigger:'.cr',start:'top 80%'}});
  gsap.from('.aw h2',{y:80,opacity:0,duration:1.1,ease:E,scrollTrigger:{trigger:'.aw',start:'top 78%'}});
  // 19: 숫자가 커지며 자리잡음
@@ -389,6 +415,7 @@ a{color:inherit}
  gsap.from('.track .s',{scaleX:0,duration:.6,ease:'power2.out',stagger:.09,scrollTrigger:{trigger:'.tl',start:'top 85%'}});
  // 표지 그림: 마우스를 따라 살짝
  if(matchMedia('(pointer:fine)').matches){var bg=document.querySelector('.cover .bg');document.querySelector('.cover').addEventListener('mousemove',function(e){gsap.to(bg,{x:(e.clientX/innerWidth-.5)*-24,y:(e.clientY/innerHeight-.5)*-14,duration:1.2,ease:'power2.out'})})}
+ gsap.from('.chn article',{y:60,rotationX:-40,transformPerspective:800,opacity:0,duration:.9,ease:'back.out(1.4)',stagger:.1,scrollTrigger:{trigger:'.chn .g',start:'top 85%'}});
  gsap.from('.st div',{y:40,opacity:0,duration:.8,ease:E,stagger:.1,scrollTrigger:{trigger:'.st',start:'top 85%'}});
  // ── 입체 ──
  // 사진·그림: 뒤로 눕혀져 있다가 일어서며 다가옴
